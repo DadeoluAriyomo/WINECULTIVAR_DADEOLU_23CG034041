@@ -1,0 +1,14 @@
+Name: ARIYOMO DADEOLU ADEGBOYEGUN
+Matric Number: 23CG034041
+
+Machine Learning Algorithm Used:
+Random Forest Classifier
+
+Model Persistence Method Used:
+Joblib
+
+Live URL of Hosted Application:
+https://your-render-app-url.onrender.com
+
+GitHub Repository Link:
+https://github.com/yourusername/WineCultivar_Project_YourName_MatricNo
